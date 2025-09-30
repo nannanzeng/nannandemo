@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wax display</title>
+    <link rel="stylesheet" href="./swiper-bundle.min.css">
+    <script src="./swiper-bundle.min.js"></script>
+
+
+    <style>
+
+
+
+.head{
+    display: flex;
+    background: linear-gradient(to right, rgb(33, 150, 243), rgb(244, 67, 54));
+    height: 10%;
+    
+}
+
+
+.head_a{
+    margin-top: 2vh;
+    margin-left: 38vw;
+    
+}
+
+.head_a ul a{ 
+    margin-left: 5vw;
+    font-size: large;
+    color: rgb(255, 255, 255);
+    text-decoration: none;    
+}
+
+
+.head_a ul a:hover{
+    text-decoration:underline;
+    transition:color, 0.5s; 
+    font-size: larger;
+    color:rgba(186, 0, 0, 0.927)   
+}
+
+
+.head_input img{
+    width: 8vw;
+    height: 8vh;
+    margin-left: 50px;
+}
+
+li{
+    display: inline;
+   
+    
+}
+
+.display_waxold{
+    display: flex;
+    margin: 10% 10%;
+    
+}
+
+.waximgl{
+    float: left;
+    width: 33.33%;
+    padding: 15px;
+}
+
+.display_waxold img{
+    width: 200px;
+    height: auto;
+    margin: 20px auto;
+    box-shadow: 0 0 2px 3px #8c8c8c; 
+    transition: transform 0.8s;
+
+}
+.display_waxold img:hover{
+    transform: scale(1.1);
+ 
+    height: auto;
+    transition: width 0.6s;
+
+
+
+}
+
+
+footer{
+
+display: flex;
+    justify-content: center;
+    text-align: center;
+
+}
+
+
+footer a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: black;
+    
+
+}
+
+
+/*************************************************/
+
+
+
+#box{
+    /* position:fixed;
+    width: 100%; */
+    /* height: 100%; */
+    background-color: #2c8dfb;
+
+}
+.swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+
+
+
+.swiper-wrapper li a{
+  text-decoration: none;
+  
+
+
+  color: #ffffff;
+}
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .menu {    
+      min-width: 100px;
+      width: 65%;
+      max-width: 320px;
+      background-color: #2c8dfb;
+      color: #d71717;
+    }
+
+    .content {
+      width: 100%;
+    }
+
+    .menu-button {
+      position: absolute;
+      top: 0px;
+      left: 0px;
+      padding: 15px;
+      cursor: pointer;
+      -webkit-transition: 0.3s;
+      transition: 0.3s;
+      background-color: #2c8dfb;
+    }
+
+    .menu-button .bar:nth-of-type(1) {
+      margin-top: 0px;
+    }
+
+    .menu-button .bar:nth-of-type(3) {
+      margin-bottom: 0px;
+    }
+
+    .bar {
+      position: relative;
+      display: block;
+      width: 50px;
+      height: 5px;
+      margin: 10px auto;
+      background-color: #fff;
+      border-radius: 10px;
+      -webkit-transition: 0.3s;
+      transition: 0.3s;
+    }
+
+    .menu-button:hover .bar:nth-of-type(1) {
+      -webkit-transform: translateY(1.5px) rotate(-4.5deg);
+      -ms-transform: translateY(1.5px) rotate(-4.5deg);
+      transform: translateY(1.5px) rotate(-4.5deg);
+    }
+
+    .menu-button:hover .bar:nth-of-type(2) {
+      opacity: 0.9;
+    }
+
+    .menu-button:hover .bar:nth-of-type(3) {
+      -webkit-transform: translateY(-1.5px) rotate(4.5deg);
+      -ms-transform: translateY(-1.5px) rotate(4.5deg);
+      transform: translateY(-1.5px) rotate(4.5deg);
+    }
+
+    .cross .bar:nth-of-type(1) {
+      -webkit-transform: translateY(15px) rotate(-45deg);
+      -ms-transform: translateY(15px) rotate(-45deg);
+      transform: translateY(15px) rotate(-45deg);
+    }
+
+    .cross .bar:nth-of-type(2) {
+      opacity: 0;
+    }
+
+    .cross .bar:nth-of-type(3) {
+      -webkit-transform: translateY(-15px) rotate(45deg);
+      -ms-transform: translateY(-15px) rotate(45deg);
+      transform: translateY(-15px) rotate(45deg);
+    }
+
+    .cross:hover .bar:nth-of-type(1) {
+      -webkit-transform: translateY(13.5px) rotate(-40.5deg);
+      -ms-transform: translateY(13.5px) rotate(-40.5deg);
+      transform: translateY(13.5px) rotate(-40.5deg);
+    }
+
+    .cross:hover .bar:nth-of-type(2) {
+      opacity: 0.1;
+    }
+
+    .cross:hover .bar:nth-of-type(3) {
+      -webkit-transform: translateY(-13.5px) rotate(40.5deg);
+      -ms-transform: translateY(-13.5px) rotate(40.5deg);
+      transform: translateY(-13.5px) rotate(40.5deg);
+    }
+
+
+
+
+
+
+
+
+
+
+    .hero {
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7));
+      
+            padding-top: 80px;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-content .btn{
+
+          
+          margin: 0 auto;
+          margin-left: 333px;
+         
+          
+
+          /* display: flex;
+          align-items: center;
+          justify-content: center; */
+
+        }
+        
+        .hero h1 {
+            color:  rgb(33, 150, 243);
+           
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.5rem;
+            margin-bottom: 38px;
+            text-shadow: 2px 2px 5px rgba(33, 150, 243, 0.6);
+        }
+        
+        .hero p {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #ddd;
+        }
+        
+        .btn {
+            display: inline-block;
+       
+           
+            background: rgb(33, 150, 243);
+            color: #1a1a1a;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 18px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        
+        .btn:hover {
+            background:rgb(122, 187, 240);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* 作品集区域样式 */
+        .portfolio {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color:rgb(33, 150, 243);
+            margin-bottom: 15px;
+        }
+        
+        .section-title p {
+            color: #aaa;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            background: transparent;
+            color: #54bff5;
+            border: 2px solid rgb(33, 150, 243);
+            padding: 8px 20px;
+            margin: 5px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .filter-btn.active, .filter-btn:hover {
+            background: rgb(33, 150, 243);
+            color: #1a1a1a;
+        }
+        
+        .portfolio-grid {
+            /* display: grid; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+          
+        }
+        
+        .portfolio-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            height: 400px;
+        }
+        
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .portfolio-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .portfolio-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            /*垂直*/
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.6s;
+            
+            text-align: center;
+        }
+        
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+        
+        .portfolio-overlay h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color:rgb(33, 150, 243);
+        }
+        
+        .portfolio-overlay p {
+            color: #f5f5f5;
+            margin-bottom: 15px;
+        }
+        
+        /* 艺术家介绍区域样式 */
+        .about {
+            padding: 100px 0;
+            background: #222;
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        
+        .about-image {
+            flex: 1;
+            min-width: 30px;
+        }
+        
+        .about-image img {
+            margin-left: 50%;
+            width: 50%;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .about-text h2 {
+            font-size: 2.5rem;
+            color:rgb(33, 150, 243);
+            margin-bottom: 20px;
+        }
+
+     
+        
+        .about-text p {
+            margin-bottom: 15px;
+            color: #ddd;
+        }
+        
+        /* 联系区域样式 */
+        .contact {
+            padding: 100px 0;
+        }
+        
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #222;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: rgb(33, 150, 243);
+        }
+        
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #444;
+            border-radius: 5px;
+            background: #333;
+            color: #f5f5f5;
+        }
+        
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* 页脚样式 */
+
+      
+        .social-links {
+            margin-bottom: 20px;
+        }
+        
+        .social-links a {
+            color: #f5f5f5;
+            font-size: 1.5rem;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+        
+        .social-links a:hover {
+            color: rgb(33, 150, 243);
+        }
+        
+        .copyright {
+            color: #777;
+            font-size: 0.9rem;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+              
+            }
+            
+            .portfolio-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+        }
+
+
+
+
+
+    
+
+
+   
+    </style>
+</head>
+
+
+
+
+<body>
+    <div class="head">
+
+    <div class="head_input">
+        <img src="rec/云艺logo.png" alt="" >
+    </div>
+
+ <div class="head_a">
+
+    <ul>
+        <li><a href="./demo.html" target="_blank">首页</a></li>
+        <li><a href="./display.html" target="_blank">蜡像作品</a></li>
+        <li><a href="#">蜡像馆</a></li>
+        <li><a href="#">博物馆</a></li>
+        <li><a href="./about_us.html" target="_blank">关于我们</a></li>
+        <li><a href="./contact.html" target="_blank">联系邮箱</a></li>
+    </ul>           
+    </div>
+</div>
+
+
+
+<div id="box">
+
+
+   <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide menu">
+            <ul>
+                <li>
+                  <a href="#">戏曲蜡像</a>
+                  <a href="#">名人蜡像</a>
+                  <a href="#">定制蜡像</a>
+                  <a href="#">其他</a>
+              
+                </li>
+            </ul>
+          </div>
+          
+          <div class="swiper-slide content">
+            <div class="menu-button">
+              <div class="bar"></div>
+              <div class="bar"></div>
+              <div class="bar"></div>
+            </div>
+  
+          </div>
+        </div>
+      </div>
+
+
+
+</div>
+
+
+    <div class="display_waxold">
+
+      
+        <div class="waximgl">
+            <img src="./rec/方图6.png" alt="">
+            <a href="" target="_blank"></a>
+        </div>
+
+        <div class="waximgl">
+            <img src="./rec/方图6.png" alt="">
+        </div>
+        <div class="waximgl">
+            <img src="./rec/方图6.png" alt="">
+        </div>
+        <div class="waximgl">
+            <img src="./rec/方图6.png" alt="">
+        </div>
+        <div class="waximgl">
+            <img src="./rec/方图6.png" alt="">
+        </div>
+        <div class="waximgl">
+            <img src="./rec/方图6.png" alt="">
+        </div>
+
+    </div>
+    <section class="hero">
+      <div class="container">
+          <div class="hero-content">
+              <h1>栩栩如生的蜡像艺术</h1>
+              <p>探索我们精心制作的蜡像作品集，每一件作品都凝聚了艺术家的心血与技艺，逼真再现人物神韵与细节。</p>
+              <a href="#portfolio" class="btn">浏览作品</a>
+          </div>
+      </div>
+  </section>
+
+  <!-- 作品集区域 -->
+  <section id="portfolio" class="portfolio">
+      <div class="container">
+          <div class="section-title">
+              <h2>精选作品</h2>
+              <p>欣赏我们最具代表性的蜡像艺术作品</p>
+          </div>
+          
+          <div class="filter-buttons">
+              <button class="filter-btn active" data-filter="all">全部</button>
+              <button class="filter-btn" data-filter="celebrity">名人</button>
+              <button class="filter-btn" data-filter="historical">历史人物</button>
+              <button class="filter-btn" data-filter="sports">体育明星</button>
+              <button class="filter-btn" data-filter="custom">定制作品</button>
+          </div>
+          
+          <div class="portfolio-grid">
+              <div class="portfolio-item" data-category="celebrity">
+                  <img src="./rec/1.png" alt="">
+                  <div class="portfolio-overlay">
+                      <h3>著名演员</h3>
+                      <p>好莱坞影星蜡像，精确捕捉面部表情和神态</p>
+                      <a href="#" class="btn">查看详情</a>
+                  </div>
+              </div>
+              
+              <div class="portfolio-item" data-category="historical">
+                  <img src="./rec/1.png" alt="">
+                  <div class="portfolio-overlay">
+                      <h3>历史伟人</h3>
+                      <p>重要历史人物蜡像，还原历史瞬间</p>
+                      <a href="#" class="btn">查看详情</a>
+                  </div>
+              </div>
+              
+              <div class="portfolio-item" data-category="sports">
+                  <img src="./rec/1.png" alt="">
+                  <div class="portfolio-overlay">
+                      <h3>功夫明星</h3>
+                      <p>著名武术演员蜡像，弘扬中华传统文化</p>
+                      <a href="#" class="btn">查看详情</a>
+                  </div>
+              </div>
+              
+              <div class="portfolio-item" data-category="custom">
+                  <img src="./rec/1.png" alt="">
+                  <div class="portfolio-overlay">
+                      <h3>亲人纪念</h3>
+                      <p>为客户定制的亲人纪念蜡像，保留那份美好回忆</p>
+                      <a href="#" class="btn">查看详情</a>
+                  </div>
+              </div>
+              
+              <div class="portfolio-item" data-category="celebrity">
+                  <img src="./rec/1.png" alt="">
+                  <div class="portfolio-overlay">
+                      <h3>音乐传奇</h3>
+                      <p>著名音乐家蜡像，再现舞台风采</p>
+                      <a href="#" class="btn">查看详情</a>
+                  </div>
+              </div>
+              
+              <div class="portfolio-item" data-category="historical">
+                  <img src="./rec/1.png" alt="">
+                  <div class="portfolio-overlay">
+                      <h3>文学巨匠</h3>
+                      <p>著名作家蜡像，展现创作时的深思神态</p>
+                      <a href="#" class="btn">查看详情</a>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+
+  <section id="about" class="about">
+      <div class="container">
+          <div class="section-title">
+              <h2>关于我们</h2>
+              <p>团队来源于广州美术学院，自2018年起，便潜心深耕于蜡像艺术这片沃土。</p>
+          </div>
+          
+          <div class="about-content">
+              <div class="about-image">
+                  <img src="http://n.sinaimg.cn/collect/crawl/97/w550h347/20180410/1BUu-fytnfyp1737625.jpg
+                  " alt="艺术家工作照" >
+              </div>
+              <div class="about-text">
+                  <h2>精湛技艺，传承创新</h2>
+                  <p>我们的团队由多位资深蜡像艺术家组成，拥有超过10年的蜡像制作经验。每一位艺术家都致力于将蜡像艺术推向新的高度。</p>
+                  <p>我们采用最先进的技术与传统工艺相结合，确保每一件作品都达到博物馆级别的质量标准。从雕塑、模具制作到上色和毛发植入，每一个步骤都精益求精。</p>
+                  <p>无论是历史人物、当代名人还是私人定制，我们都以同样的专业态度对待，力求完美再现每一个细节。</p>
+                  <a href="#contact" class="btn">联系我们</a>
+              </div>
+          </div>
+      </div>
+  </section>
+
+
+  <section id="contact" class="contact">
+      <div class="container">
+          <div class="section-title">
+              <h2>联系我们</h2>
+              <p>有兴趣定制蜡像或了解更多信息？请与我们联系</p>
+          </div>
+          
+          <div class="contact-form">
+              <form>
+                  <div class="form-group">
+                      <label for="name">您的姓名</label>
+                      <input type="text" id="name" required>
+                  </div>
+                  <div class="form-group">
+                      <label for="email">电子邮箱</label>
+                      <input type="email" id="email" required>
+                  </div>
+                  <div class="form-group">
+                      <label for="subject">主题</label>
+                      <input type="text" id="subject">
+                  </div>
+                  <div class="form-group">
+                      <label for="message">留言</label>
+                      <textarea id="message" required></textarea>
+                  </div>
+                  <button type="submit" class="btn">发送消息</button>
+              </form>
+          </div>
+      </div>
+  </section>
+
+
+<script>
+        var menuButton = document.querySelector('.menu-button');
+        var openMenu = function () {
+          swiper.slidePrev();
+        };
+        var swiper = new Swiper('.swiper', {
+          slidesPerView: 'auto',
+          initialSlide: 1,
+          resistanceRatio: 0,
+          slideToClickedSlide: true,
+          on: {
+            slideChangeTransitionStart: function () {
+              var slider = this;
+              if (slider.activeIndex === 0) {
+                menuButton.classList.add('cross');
+                // required because of slideToClickedSlide
+                menuButton.removeEventListener('click', openMenu, true);
+              } else {
+                menuButton.classList.remove('cross');
+              }
+            },
+            slideChangeTransitionEnd: function () {
+              var slider = this;
+              if (slider.activeIndex === 1) {
+                menuButton.addEventListener('click', openMenu, true);
+              }
+            },
+          },
+        });
+      </script>
+
+  <script>
+      // 简单的筛选功能
+      document.addEventListener('DOMContentLoaded', function() {
+          const filterButtons = document.querySelectorAll('.filter-btn');
+          const portfolioItems = document.querySelectorAll('.portfolio-item');
+          
+          filterButtons.forEach(button => {
+              button.addEventListener('click', () => {
+                  // 移除所有按钮的active类
+                  filterButtons.forEach(btn => btn.classList.remove('active'));
+                  // 为当前点击的按钮添加active类
+                  button.classList.add('active');
+                  
+                  const filterValue = button.getAttribute('data-filter');
+                  
+                  portfolioItems.forEach(item => {
+                      if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                          item.style.display = 'block';
+                      } else {
+                          item.style.display = 'none';
+                      }
+                  });
+              });
+          });
+      });
+  </script>
+
+
+
+      
+
+
+
+
+      
+
+
+
+
+   
+
+
+
+    <footer>
+    <p>Copyright&copy;2025深圳云艺艺术科技工程有限公司 版权所有<a href="#">粤ICP备123456789号</a></p>
+    </footer>
+
+
+   
+</body>
+
+
+</html>

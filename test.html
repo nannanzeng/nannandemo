@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大疆风格页脚设计</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Helvetica Neue", Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .main-content {
+            flex: 1;
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #222;
+            font-weight: 600;
+        }
+        
+        p {
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        /* 大疆风格页脚 */
+        .dji-footer {
+            background-color: #000;
+            color: #a0a0a0;
+            padding: 60px 0 30px;
+            font-size: 14px;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .footer-top {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-column h3 {
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background-color: #00b2ff;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: #a0a0a0;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: #00b2ff;
+        }
+        
+        .footer-contact {
+            margin-top: 10px;
+        }
+        
+        .footer-contact p {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .footer-contact i {
+            margin-right: 10px;
+            color: #00b2ff;
+            width: 16px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background-color: #222;
+            color: #fff;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: #00b2ff;
+            transform: translateY(-3px);
+        }
+        
+        .footer-divider {
+            height: 1px;
+            background: linear-gradient(to right, rgba(255,255,255,0.1), rgba(255,255,255,0.3), rgba(255,255,255,0.1));
+            margin: 30px 0;
+        }
+        
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .footer-bottom-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .footer-bottom-links a {
+            color: #a0a0a0;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-bottom-links a:hover {
+            color: #00b2ff;
+        }
+        
+        .copyright {
+            color: #666;
+        }
+        
+        .language-selector {
+            display: flex;
+            align-items: center;
+            color: #a0a0a0;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+        
+        .language-selector:hover {
+            color: #00b2ff;
+        }
+        
+        .language-selector i {
+            margin-right: 8px;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .footer-top {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .footer-bottom-links {
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .footer-bottom-links {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-content">
+        <h1>网页主要内容区域</h1>
+        <p>向下滚动查看大疆风格的页脚设计。此页脚采用深色背景、清晰的信息分区和专业的布局，模仿大疆官网的页脚风格。</p>
+        <p>页脚包含产品分类、支持服务、联系信息、社交媒体链接以及版权信息等典型元素。</p>
+    </div>
+    
+    <footer class="dji-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-column">
+                    <h3>产品系列</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">消费级无人机</a></li>
+                        <li><a href="#">专业级无人机</a></li>
+                        <li><a href="#">教育机器人</a></li>
+                        <li><a href="#">手持设备</a></li>
+                        <li><a href="#">自动驾驶</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>支持服务</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">产品支持</a></li>
+                        <li><a href="#">保修政策</a></li>
+                        <li><a href="#">服务请求</a></li>
+                        <li><a href="#">飞行指南</a></li>
+                        <li><a href">常见问题</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>企业合作</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">企业解决方案</a></li>
+                        <li><a href="#">开发者平台</a></li>
+                        <li><a href="#">合作伙伴</a></li>
+                        <li><a href="#">大学合作</a></li>
+                        <li><a href="#">招聘信息</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>联系我们</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone"></i> 400-700-0303</p>
+                        <p><i class="fas fa-envelope"></i> support@dji.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 深圳市南山区高新南四道18号</p>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" title="微博"><i class="fab fa-weibo"></i></a>
+                        <a href="#" title="微信"><i class="fab fa-weixin"></i></a>
+                        <a href="#" title="知乎"><i class="fab fa-zhihu"></i></a>
+                        <a href="#" title="优酷"><i class="fab fa-youku"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-divider"></div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-links">
+                    <a href="#">关于我们</a>
+                    <a href="#">隐私政策</a>
+                    <a href="#">条款条件</a>
+                    <a href="#">法律声明</a>
+                    <a href="#">Cookie政策</a>
+                </div>
+                
+                <div class="copyright">
+                    © 2023 大疆创新 版权所有
+                </div>
+                
+                <div class="language-selector">
+                    <i class="fas fa-globe"></i>
+                    <span>简体中文</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 简单的语言选择功能
+        document.querySelector('.language-selector').addEventListener('click', function() {
+            alert('语言选择功能');
+        });
+        
+        // 平滑滚动到顶部
+        document.querySelectorAll('.footer-links a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                // 在实际应用中这里应该是页面导航
+                alert('导航到: ' + this.textContent);
+            });
+        });
+    </script>
+</body>
+</html>

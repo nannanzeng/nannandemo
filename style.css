@@ -1,0 +1,437 @@
+/* *{
+
+
+width: 100%;
+height: 100%;
+} */
+
+html,
+body {
+  position: relative;
+  height: 100%;
+ 
+}
+
+
+.box{
+    width: 100%;
+    height: 48vh;
+    background: linear-gradient(to right, rgb(33, 150, 243), rgb(244, 67, 54));
+    margin: 100px auto;
+    box-shadow: 0 8px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(89, 89, 89, 0.19);
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+
+  .boxdemo{
+
+    width: 100%;
+    height: 48vh;
+    margin: 100px auto;
+
+
+    background: linear-gradient(to right, rgb(33, 150, 243), rgb(244, 67, 54));
+
+  }
+
+
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+    overflow: hidden;
+  }
+
+/****************************************************/
+
+
+.head{
+    
+    display: flex;
+    background: linear-gradient(to right, rgb(33, 150, 243), rgb(244, 67, 54));
+
+    height: 10%;
+}
+
+.main_banner{
+display: flex;
+
+}
+
+.main_banner img{
+    margin-top: 30px;
+    width: 33vw;
+    height: 90vh;
+}
+
+.main{
+    width: 100%;
+    height: 100%;
+
+    
+    background-color: rgb(0, 0, 0);
+   
+}
+
+
+@keyframes fontmove {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.main_banner {
+    font-size: 2.2rem;
+    font-weight: bold;
+    display: flex;
+}
+
+.main h1 {
+    opacity: 0;
+    transform: translateY(30px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fontmove 2s forwards;
+    font-size: 300%;
+    color: rgb(223, 145, 145);
+    margin-left: 13vw;
+
+}
+
+
+
+.business{
+    display: flex;
+    background-color: rgb(0, 0, 0);
+}
+.business_one{
+margin: 100px auto;
+
+background-color: blanchedalmond;
+width: 300px;
+height: 300px;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(97, 95, 95, 0.19);
+}
+
+
+
+.head_input img{
+    width: 8vw;
+    height: 8vh;
+    margin-left: 50px;
+}
+
+
+
+li{
+    display: inline;
+    
+}
+
+
+
+
+.head_a{
+    margin-top: 2vh;
+
+
+
+    margin-left: 38vw;
+    
+}
+
+.head_a ul a{
+
+    margin-left: 5vw;
+    font-size: large;
+    color: rgb(255, 255, 255);
+    text-decoration: none;    
+
+}
+
+.head_a ul a:hover{
+    text-decoration:underline;
+    transition:color, 0.5s; 
+    font-size: larger;
+    color:rgba(186, 0, 0, 0.927)
+    
+    
+}
+
+
+
+footer a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+
+}
+
+
+
+
+.business_three{
+    
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+   
+
+
+}
+.business_two{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.mian_font{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+
+.Introduction_Area{
+padding: 30px;
+background-color: #000000;
+    
+}
+
+
+.feature_main{
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    height: 100vh;
+    padding: 10px 0;
+
+    
+     
+}
+
+
+
+.features_wax{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: #363636;
+  
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.8); 
+   
+}
+
+.features_wax:hover{
+    transform: translateY(-10px);
+}
+
+.features_wax h2{
+    color: #ffffff;
+    font-size: xx-large;
+}
+.features_wax p{
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+.wax_iconfont{
+    color: rgb(33, 150, 243); 
+    
+    
+ 
+}
+.wax_iconfont i{
+    font-size: 100px;
+}
+
+
+
+
+/* 时间线 */
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.container p{
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: x-large;
+
+}
+.container h2{
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: 6rem;
+    /* opacity: 0;
+    animation: fontmove 2s forwards; */
+    
+     
+
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+
+.timeline {
+    padding: 100px 0;
+    background: #000000;
+}
+
+.timeline-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline-container::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background: rgb(33, 150, 243);
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px;
+}
+
+.timeline-item {
+    padding: 10px 40px;
+    position: relative;
+    width: 50%;
+    box-sizing: border-box;
+}
+
+.timeline-item:nth-child(odd) {
+    left: 0;
+}
+
+.timeline-item:nth-child(even) {
+    left: 50%;
+}
+
+.timeline-content {
+    padding: 20px;
+    background: #333;
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.timeline-content h3 {
+    text-align: center;
+    color: rgb(33, 150, 243);
+    margin-bottom: 10px;
+}
+
+
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .timeline-container::after {
+        left: 31px;
+    }
+    
+    .timeline-item {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+    }
+    
+    .timeline-item:nth-child(even) {
+        left: 0;
+    }
+}
+
+.introduce_video{
+
+    background-color: black;
+}
+video{
+   
+  
+    width: 100%;
+    height: 100%;
+
+  
+    
+}
+
+
+
+
+
+
+footer{
+    width: 100vw;
+    height: 30vh;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+footer p{
+    color: #fff;
+    
+}
+
+
+
+
+
